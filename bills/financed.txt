@@ -1,0 +1,12 @@
+Carrier: BlueLine Cellular
+Customer: Sam Example
+Account number: 000-333-444
+Plan: Blue Max
+Lines: 1
+Phones: aurora
+
+Service: $75.00
+Taxes and fees: $6.50
+Phone installments: $30.00
+Total due: $111.50
+Remaining phone balance: $360.00

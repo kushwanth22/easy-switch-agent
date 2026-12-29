@@ -1,0 +1,12 @@
+Carrier: Summit Wireless
+Customer: Jordan Example
+Address: 100 Sample Street, Springfield
+Account number: 000-111-222
+Plan: Unlimited Pro
+Lines: 3
+Phones: nova, nova, aurora
+
+Service: $165.00
+AutoPay discount: -$15.00
+Taxes and fees: $14.85
+Total due: $164.85

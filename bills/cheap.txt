@@ -1,0 +1,10 @@
+Carrier: BlueLine Cellular
+Customer: Lee Example
+Account number: 000-555-666
+Plan: Blue Basic
+Lines: 1
+Phones: nova
+
+Service: $35.00
+Taxes and fees: $2.80
+Total due: $37.80

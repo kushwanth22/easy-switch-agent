@@ -1,0 +1,10 @@
+Carrier: Summit Wireless
+Customer: Pat Example
+Account number: 000-777-888
+Plan: Unlimited Start
+Lines: 2
+Phones: nova, nova
+
+Service: $110.00
+Taxes and fees: $9.90
+Total due: $142.35
